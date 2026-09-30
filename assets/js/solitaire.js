@@ -74,7 +74,7 @@
   try { var saved = localStorage.getItem('mk-solitaire-size'); if (saved === 'full' || saved === 'quick') S.size = saved; } catch (e) { /* storage off */ }
 
   app.innerHTML =
-    '<div class="game-status"><span class="chip chip--pink" id="sol-left"></span><span class="chip">No timer</span><span class="chip chip--tonal" id="sol-moves"></span></div>' +
+    '<div class="game-status"><span class="chip chip--pink" id="sol-left"></span><span class="chip chip--tonal" id="sol-moves"></span></div>' +
     '<div class="sol-wrap"><div class="sol-board" id="sol-board" aria-label="Mahjong solitaire board"></div></div>' +
     '<p class="ph-msg" id="sol-msg" aria-live="polite"></p>' +
     '<div class="game-actions"><button class="btn btn--pink" id="sol-hint" type="button">Show me a pair</button>' +
